@@ -1,230 +1,310 @@
 # Lumi - Your AI-Powered Study Assistant
 
-Lumi is a Retrieval-Augmented Generation (RAG) application built with Streamlit and LangChain. It allows you to create a personalized knowledge base from your study materials (PDFs and YouTube videos) and ask questions to get detailed, source-backed answers and AI-generated analysis.
+Lumi is a Retrieval-Augmented Generation (RAG) application built with Streamlit and LangChain. It allows users to create a personalized knowledge base from study materials such as PDF files and YouTube videos, then ask questions and receive detailed, source-backed answers with AI-generated analysis.
 
-### Screenshots
+## Repository
 
-![Lumi Screenshot](https://github.com/duduBmoon21/naive-rag-system/blob/main/ScreenShots/1.png)
-\*(Note: This screenshot shows the actual Lumi interface.) 
+[View the previous project on GitHub](https://github.com/duduBmoon21/naive-rag-system)
+
+## Screenshot
+
+![Lumi Screenshot](https://github.com/eleanortefera/lumi-rag-app/blob/main/ScreenShots/2.png)
+*The screenshot above shows the Lumi application interface.*
 
 ---
 
-## ✨ Features
+## Features
 
-- **Multi-Source Ingestion:** Upload multiple PDFs or provide YouTube video URLs to build your knowledge base.
-- **Collection Management:** Organize your documents into distinct collections for different subjects or topics.
-- **Hybrid Search:** Combines dense vector search (FAISS) and sparse keyword search (BM25) for robust and relevant document retrieval.
-- **Relevance Reranking:** Uses a `Cross-Encoder` model to re-rank retrieved documents, ensuring the most relevant context is passed to the language model.
-- **Interactive Chat Interface:** A familiar chat UI to query your knowledge base and maintain conversation history.
+- **Multi-Source Ingestion:** Upload multiple PDF files or provide YouTube video URLs to build a knowledge base.
+- **Collection Management:** Organize documents into separate collections for different subjects or topics.
+- **Hybrid Search:** Combines dense vector search using FAISS with sparse keyword search using BM25.
+- **Relevance Reranking:** Uses a Cross-Encoder model to rerank retrieved documents before sending context to the language model.
+- **Interactive Chat Interface:** Provides a familiar chat interface with conversation history.
 - **Dual-Response System:**
-  - **From Your Materials:** Provides a direct answer based *strictly* on the content of your uploaded documents.
-  - **Lumi's Analysis:** Offers a separate, AI-generated analysis that synthesizes information, draws connections, and provides deeper insights.
-- **Source-Backed Answers:** Every answer includes expandable references to the exact text chunks from the original documents.
-- **Manual Chunk Selection:** For targeted questions, you can manually select specific text chunks to focus the AI's attention.
-- **Configurable Retrieval:** Easily adjust the number of documents to retrieve (Top-K) and toggle the reranker on/off via the sidebar.
+  - **From Your Materials:** Generates an answer based strictly on the uploaded documents.
+  - **Lumi's Analysis:** Provides a separate AI-generated analysis with deeper explanations and connections.
+- **Source-Backed Answers:** Displays expandable references to the exact text chunks used to generate each answer.
+- **Manual Chunk Selection:** Allows users to select specific text chunks for more targeted questions.
+- **Configurable Retrieval:** Lets users adjust the number of retrieved documents and enable or disable reranking from the sidebar.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Frontend:** Streamlit
 - **LLM Orchestration:** LangChain
-- **LLM Provider:** Groq (using Llama 3 models for speed and performance)
-- **Embeddings & Reranking:** Hugging Face Sentence-Transformers
-- **Vector Store:** FAISS (in-memory)
+- **LLM Provider:** Groq
+- **Language Models:** Llama 3 models
+- **Embeddings and Reranking:** Hugging Face Sentence-Transformers
+- **Vector Store:** FAISS
 - **Sparse Retrieval:** rank-bm25
-- **Document Loading:** `PyPDF`, `yt-dlp`
+- **PDF Loading:** PyPDF
+- **YouTube Processing:** yt-dlp
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
-Follow these steps to set up and run the project locally.
+Follow the steps below to set up and run the project locally.
 
 ### 1. Prerequisites
 
-- Python 3.9+
+Make sure Python is installed on your computer.
 
+```bash
+python --version
+```
 
 ### 2. Clone the Repository
 
 ```bash
-git clone https://github.com/duduBmoon21/naive-rag-system.git
-cd naive-rag-system
+git clone Ghttps://github.com/eleanortefera/lumi-rag-app
+cd lumi-rag-app
 ```
 
-### 3. Set Up a Virtual Environment
+### 3. Create a Virtual Environment
 
-It's highly recommended to use a virtual environment to manage dependencies.
+Using a virtual environment is recommended to keep project dependencies isolated.
+
+#### Windows
 
 ```bash
-# For Windows
 python -m venv venv
 .\venv\Scripts\activate
+```
 
-# For macOS/Linux
+#### macOS or Linux
+
+```bash
 python3 -m venv venv
 source venv/bin/activate
 ```
 
 ### 4. Install Dependencies
 
-Install all required packages from the `requirements.txt` file.
-
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. Set Up Environment Variables
+### 5. Configure Environment Variables
 
-This project requires an API key from Groq to use their language models.
+This project requires a Groq API key.
 
-1.  Create a file named `.env` in the root of the project directory.
-2.  Sign up for a free account at the Groq Console ([Get it here](https://console.groq.com)) and create an API key.
-3.  Add the key to your `.env` file like this:
+1. Create a file named `.env` in the root directory of the project.
+2. Create an API key from the [Groq Console](https://console.groq.com).
+3. Add the API key to the `.env` file:
 
-    ```
-    GROQ_API_KEY="gsk_YourSecretKeyGoesHere"
-    ```
+```env
+GROQ_API_KEY="gsk_YourSecretKeyGoesHere"
+```
+
+Do not commit your real `.env` file or API key to GitHub.
 
 ### 6. Run the Application
-
-Launch the Streamlit app with the following command:
 
 ```bash
 streamlit run app.py
 ```
 
-The application will open in a new tab in your web browser.
+The application should open automatically in your default web browser.
 
 ---
 
-## 📖 Usage Guide
+## Usage Guide
 
-### 1. Uploading Materials
+### Uploading Materials
 
-* **PDFs:** Drag & drop or select files (200MB max each)
-* **YouTube:** Paste URL (must have English captions)
+#### PDF Files
 
-### 2. Processing
+- Drag and drop PDF files into the upload area.
+- You can also browse and select files from your computer.
+- Each file can be up to 200 MB.
+- Text-based PDF files work best.
 
-* Click **"Process Materials"**
-* Monitor real-time progress in the status window
+#### YouTube Videos
 
-### 3. Asking Questions
+- Paste a YouTube video URL into the provided field.
+- The video must have accessible English captions or subtitles.
 
-Here is an example of the two-part response format:
+### Processing Materials
 
-> **Question:** *What is Retrieval-Augmented Generation?*
+1. Add your PDF files or YouTube URLs.
+2. Click **Process Materials**.
+3. Follow the processing progress shown in the application.
+
+### Asking Questions
+
+After the materials are processed, enter a question in the chat interface.
+
+Example:
+
+> **Question:** What is Retrieval-Augmented Generation?
 >
-> **🤖 Lumi's Answer:**
+> **Lumi's Answer**
 >
-> **From Your Sources:**
+> **From Your Sources**
 >
-> > RAG (Retrieval-Augmented Generation) is an AI framework for retrieving facts from an external knowledge base to ground large language models (LLMs) on the most accurate, up-to-date information and to give users insight into the LLMs' generative process.
-> > *Source: `lecture_notes.pdf`, page 3*
+> RAG, or Retrieval-Augmented Generation, is an AI framework that retrieves information from an external knowledge base before generating an answer.
 >
-> **Lumi's Analysis:**
+> *Source: `lecture_notes.pdf`, page 3*
 >
-> > This means that instead of just relying on its pre-trained knowledge, which can be outdated, a RAG system actively looks up current information before answering. Think of it like an open-book exam for an AI. It's a powerful technique to reduce hallucinations and build more trustworthy AI assistants, especially for specialized topics like your study materials.
+> **Lumi's Analysis**
+>
+> A RAG system works like an open-book exam for an AI model. Instead of relying only on information learned during training, it searches the uploaded materials for relevant information before creating a response. This can reduce hallucinations and improve the reliability of answers.
 
-* **Reset:** Click *"Start New Session"* to clear all data.
+### Starting a New Session
+
+Click **Start New Session** to clear the current documents, questions, and conversation history.
 
 ---
 
-## 🛠 Technical Architecture
+## Technical Architecture
 
-### Diagram
+### Workflow Diagram
 
 ```mermaid
 flowchart TD
     A[User Query] --> B[Hybrid Retrieval]
 
     subgraph B [Two-Path Retrieval]
-        C[FAISS Vector Store<br/>Dense/Semantic Search]
-        D[BM25 Index<br/>Sparse/Keyword Search]
+        C[FAISS Vector Store<br/>Dense Semantic Search]
+        D[BM25 Index<br/>Sparse Keyword Search]
     end
 
-    C --> E[Merge & Deduplicate<br/>Results]
+    C --> E[Merge and Deduplicate Results]
     D --> E
 
     E --> F{Reranker Enabled?}
-    F -- Yes --> G[Cross-Encoder Reranking<br/>Semantic Reordering]
+    F -- Yes --> G[Cross-Encoder Reranking]
     F -- No --> H[Use Initial Ranking]
 
     G --> I[Select Top-K Chunks]
     H --> I
 
-    I --> J[Pass to QA Chain<br/>for Answer Generation]
+    I --> J[Pass Context to QA Chain]
+    J --> K[Generate Source-Based Answer]
+    J --> L[Generate Lumi Analysis]
 ```
 
-### Key Components
+### Main Components
 
-* **Streamlit UI**: Web front-end for user interaction, file uploads, and displaying results.
-* **Document Loaders (`PyPDF`, `yt-dlp`)**: Extract text from PDFs and YouTube transcripts.
-* **Hybrid Retrieval**: Combines dense semantic search (FAISS) and sparse keyword search (BM25).
-* **Reranker (Cross-Encoder)**: Optionally reorders search results for better semantic relevance.
-* **Top-K Chunk Selection**: Filters the most relevant chunks to pass to the QA chain.
-* **LangChain QA Chain & Groq LLM**: Generates two-part answers: source-based content and independent analysis.
-
----
-
-## 🔧 Troubleshooting
-
-| Issue                         | Solution                                             |
-| ----------------------------- | ---------------------------------------------------- |
-| "No captions available"       | Try a different YouTube video with English subtitles |
-| "PDF extraction failed"       | Ensure the PDF isn’t scanned/image-based             |
-| Groq API errors               | Check your `.env` file and quota at the Groq Console |
+- **Streamlit Interface:** Handles user input, uploads, configuration, and result display.
+- **Document Loaders:** Extract text from PDF files and YouTube transcripts.
+- **Text Chunking:** Splits extracted text into smaller searchable sections.
+- **FAISS Retrieval:** Finds semantically similar chunks using vector embeddings.
+- **BM25 Retrieval:** Finds relevant chunks using keyword matching.
+- **Hybrid Retrieval:** Combines FAISS and BM25 results.
+- **Cross-Encoder Reranker:** Reorders retrieved chunks according to semantic relevance.
+- **Top-K Selection:** Selects the most relevant chunks for answer generation.
+- **LangChain QA Chain:** Passes the selected context to the language model.
+- **Groq LLM:** Generates the final source-based answer and Lumi analysis.
 
 ---
 
-## ❓ FAQs
+## Troubleshooting
 
-**Q: Can I use private YouTube videos?**
-A: Only if they have public captions enabled.
-
-**Q: What PDF formats are supported?**
-A: Text-based PDFs (not scanned documents).
-
-**Q: How do I improve answer quality?**
-A: Upload more related materials for better cross-referencing.
+| Issue | Solution |
+|---|---|
+| No captions are available | Use a YouTube video with accessible English subtitles or captions. |
+| PDF extraction fails | Confirm that the PDF contains selectable text and is not only scanned images. |
+| Groq API error | Check the API key in the `.env` file and confirm that the Groq account has available quota. |
+| `streamlit` is not recognized | Activate the virtual environment and run `pip install -r requirements.txt` again. |
+| Module not found | Confirm that the virtual environment is active and all dependencies are installed. |
+| Application does not open | Open the local Streamlit address shown in the terminal. |
 
 ---
 
-## 📂 Project Structure
+## Frequently Asked Questions
 
-```
+### Can I use private YouTube videos?
+
+Only videos with captions that can be accessed by the application are supported.
+
+### What PDF formats are supported?
+
+Text-based PDF documents are supported. Scanned or image-only PDF files may require OCR before they can be processed.
+
+### How can I improve answer quality?
+
+Upload related and well-structured materials, use clear questions, and enable reranking when better relevance is needed.
+
+### Does Lumi answer only from uploaded materials?
+
+Lumi separates its response into a source-based answer and an additional analysis section. The source-based section should rely on the uploaded materials.
+
+### Is my Groq API key stored in the repository?
+
+It should not be. Keep the API key inside the local `.env` file and ensure `.env` is included in `.gitignore`.
+
+---
+
+## Project Structure
+
+```text
 naive-rag-system/
 ├── helpers/
-│   ├── chain.py         # Defines the LangChain (LCEL) QA and analysis chain
-│   ├── loader.py        # Utility for loading PDF documents
-│   ├── reranker.py      # Handles Cross-Encoder reranking logic
-│   ├── retriever.py     # Implements the HybridRetriever (FAISS + BM25)
-│   └── youtube.py       # Utility for loading YouTube transcripts
-├── .env.example         # Example environment file
-├── app.py               # The main Streamlit application UI and logic
-├── README.md            # This file
-└── requirements.txt     # Project dependencies
+│   ├── chain.py
+│   ├── loader.py
+│   ├── reranker.py
+│   ├── retriever.py
+│   └── youtube.py
+├── ScreenShots/
+│   └── 1.png
+├── .env.example
+├── .gitignore
+├── app.py
+├── README.md
+└── requirements.txt
 ```
 
+### File Descriptions
+
+- `helpers/chain.py`: Defines the LangChain QA and analysis chains.
+- `helpers/loader.py`: Loads and processes PDF documents.
+- `helpers/reranker.py`: Handles Cross-Encoder reranking.
+- `helpers/retriever.py`: Implements hybrid retrieval using FAISS and BM25.
+- `helpers/youtube.py`: Loads and processes YouTube transcripts.
+- `.env.example`: Shows the required environment variable format.
+- `app.py`: Contains the main Streamlit application.
+- `requirements.txt`: Lists the required Python packages.
+- `README.md`: Contains the project documentation.
+
 ---
 
-## 🤝 Contributing
+## Contributing
 
-1. Fork the repository
+Contributions are welcome.
+
+1. Fork the repository.
 2. Create a feature branch:
 
-   ```bash
-   git checkout -b feature/your-feature
-   ```
-3. Submit a pull request
+```bash
+git checkout -b feature/your-feature
+```
+
+3. Make and test your changes.
+4. Commit the changes:
+
+```bash
+git commit -m "Add new feature"
+```
+
+5. Push the branch:
+
+```bash
+git push origin feature/your-feature
+```
+
+6. Open a pull request on GitHub.
 
 ---
 
-## 📄 License
+## License
 
-MIT License
+This project is licensed under the MIT License.
 
-## 🐛 Report Issues
-Use [GitHub Issues](https://github.com/duduBmoon21/naive-rag-system/issues)
+---
+
+## Report Issues
+
+Report bugs, request features, or submit questions through [GitHub Issues](https://github.com/eleanortefera/lumi-rag-app/issues).
