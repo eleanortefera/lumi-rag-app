@@ -1,0 +1,12 @@
+streamlit
+langchain-groq
+langchain-community
+pypdf
+python-dotenv
+sentence-transformers
+langchain-text-splitters
+rank_bm25
+langchain-huggingface
+yt-dlp
+faiss-cpu
+
