@@ -44,7 +44,7 @@ jobs:
           else
             git worktree add -q --orphan -b live /tmp/live
           fi
-          cp -r lumi dist passenger_wsgi.py requirements.txt cpanel/. /tmp/live/
+          cp -r lumi dist server.py requirements.txt cpanel/. /tmp/live/
           cd /tmp/live
           git add -A
           git add -f dist
