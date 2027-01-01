@@ -57,7 +57,7 @@ Tests: `pytest`, `ruff check .` and `npm run lint`
 
 ## Put it online
 
-Every change on `main` is tested and built, and the ready app is saved in the `live` branch. On cPanel, clone that branch and add it in Setup Python App with `passenger_wsgi.py` as the startup file, `application` as the entry point, and the keys above as environment variables.
+Every change on `main` is tested and built, and the ready app is saved in the `live` branch. On cPanel, clone that branch and add it in Setup Python App with `server.py` as the startup file, `application` as the entry point, and the keys above as environment variables.
 
 ## Limits
 
