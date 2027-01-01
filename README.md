@@ -55,6 +55,10 @@ npm run dev                       # the page, in a second terminal
 
 Tests: `pytest`, `ruff check .` and `npm run lint`
 
+## Put it online
+
+Every change on `main` is tested and built, and the ready app is saved in the `live` branch. On cPanel, clone that branch and add it in Setup Python App with `passenger_wsgi.py` as the startup file, `application` as the entry point, and the keys above as environment variables.
+
 ## Limits
 
 PDFs up to 4 MB and 150 pages, with real text in them (not photos of pages). The free AI plans allow a limited number of questions a day.

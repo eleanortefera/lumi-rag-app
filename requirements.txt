@@ -2,3 +2,4 @@ fastapi>=0.170,<1
 httpx>=0.29,<1
 pypdf>=7.4,<8
 python-multipart>=0.0.37
+a2wsgi>=1.10,<2
