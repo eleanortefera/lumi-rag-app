@@ -2,7 +2,9 @@
 
 A study coach. Add a PDF from class: Lumi asks you questions about it, shows the sentence behind every answer, and brings back what you forget.
 
-![Lumi marks the sentence that proves an answer](docs/lumi.png)
+**[Try it here](https://lumi-rag-app.vercel.app/)**, no account needed.
+
+[![Lumi marks the sentence that proves an answer](docs/lumi.png)](https://lumi-rag-app.vercel.app/)
 
 ## What it does
 
