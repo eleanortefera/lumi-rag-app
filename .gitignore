@@ -17,3 +17,10 @@ data/
 
 # Logs
 *.log
+
+# Website
+node_modules/
+.vercel/
+.pytest_cache/
+.ruff_cache/
+.venv/
