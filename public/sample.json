@@ -1,0 +1,253 @@
+{
+ "book": {
+  "title": "How memory works",
+  "pages": 6,
+  "passages": [
+   {
+    "id": 0,
+    "page": 1,
+    "text": "Why we forget In 1885 the German psychologist Hermann Ebbinghaus published a strange experiment. He learned long lists of nonsense syllables, waited, and then measured how much faster he could learn the same lists again. His result is called the forgetting curve. Forgetting is fastest right after learning, and then it slows down. After one hour, more than half of the advantage was already gone. After one day, about a third was left. What survived the first days then faded only slowly. A sketch of the forgetting curve, not real measurements. Forgetting is not a fault."
+   },
+   {
+    "id": 1,
+    "page": 1,
+    "text": "Forgetting is not a fault. The brain meets far more than it can use, so it keeps what comes back and lets the rest go. Studying well means giving the brain a reason to keep something."
+   },
+   {
+    "id": 2,
+    "page": 2,
+    "text": "A very small desk Working memory is the part of the mind that holds what you are thinking about right now. It is like a small desk: there is only room for a few things, and they fall off when you look away. In 1956 George Miller wrote that people can hold about seven items. Later research by Nelson Cowan put the number closer to four. The desk stays small, but you can put bigger things on it. Grouping small pieces into one meaningful unit is called chunking. The letters F B I C I A are six items for a beginner, and only two for someone who knows the names."
+   },
+   {
+    "id": 3,
+    "page": 2,
+    "text": "The letters F B I C I A are six items for a beginner, and only two for someone who knows the names. This is why experts seem to have better memories. A chess master does not see thirty pieces but a few familiar patterns. The more you know about a subject, the easier it is to learn more of it. It also explains why doing two things at once hurts studying. Each message you answer pushes part of the lesson off the desk."
+   },
+   {
+    "id": 4,
+    "page": 3,
+    "text": "Close the book and try Most students study by reading again. It feels good, because the text looks familiar. But recognising a page is not the same as being able to remember it. In 2006 Henry Roediger and Jeffrey Karpicke compared two ways of studying a short text. One group read it four times. Another group read it once and then tried three times to write down what they remembered. After five minutes, the readers did better. After one week, the result turned around: the group that had tested themselves remembered about 61 percent, and the readers about 40 percent."
+   },
+   {
+    "id": 5,
+    "page": 3,
+    "text": "After one week, the result turned around: the group that had tested themselves remembered about 61 percent, and the readers about 40 percent. This is called the testing effect. Pulling an idea out of memory makes the path to it stronger. A quiz is therefore not only a way to measure learning. It is a way to learn. Mistakes are useful too, as long as you see the right answer soon afterwards."
+   },
+   {
+    "id": 6,
+    "page": 4,
+    "text": "Leave a gap Five hours in one night and one hour on five days are the same amount of work. The second plan wins almost every time. This is the spacing effect, and it is one of the oldest findings in psychology. A gap works because you have started to forget. Bringing an idea back then takes effort, and the effort is what makes the memory last. How long should the gap be? In 2008 Nicholas Cepeda and his colleagues tested more than a thousand people. The best gap depended on how long they needed to remember. For a test in one week, a gap of one or two days worked well."
+   },
+   {
+    "id": 7,
+    "page": 4,
+    "text": "For a test in one week, a gap of one or two days worked well. For a test in one year, the best gap was about three weeks. A simple rule follows. Each time you remember something, wait longer before the next review. Each time you forget it, start again with a short gap."
+   },
+   {
+    "id": 8,
+    "page": 5,
+    "text": "Sleep on it Learning does not stop when you close your eyes. During sleep the brain replays parts of the day and makes new memories more stable. This process is called consolidation. New memories of facts and events first depend on a small, curved part of the brain, the hippocampus. Over time they come to rely more on the cortex, the large outer layer. Deep sleep, which mostly comes early in the night, seems to be especially important for this. A night without sleep costs you twice. What you learned the day before is not made stable, and the next day it is harder to form new memories."
+   },
+   {
+    "id": 9,
+    "page": 5,
+    "text": "What you learned the day before is not made stable, and the next day it is harder to form new memories. So the hour before bed is a good time for a short review, and a bad time to start a whole new chapter. Even a nap after studying can help."
+   },
+   {
+    "id": 10,
+    "page": 6,
+    "text": "Mix it, then explain it Many people practise one kind of problem until it feels easy, and then move on to the next kind. Mixing the kinds feels harder, and works better. This is called interleaving. In 2007 Doug Rohrer and Kelli Taylor taught students to find the volume of unusual shapes. One week later, those who had practised mixed problems solved 63 percent, and those who had practised one kind at a time solved 20 percent. Mixing teaches you to choose the method, not only to use it. Explaining helps as well. Ask yourself why something is true and how it connects to what you already know."
+   },
+   {
+    "id": 11,
+    "page": 6,
+    "text": "Ask yourself why something is true and how it connects to what you already know. If you can teach it to a friend in simple words, you understand it. If you get stuck, you have found the exact place to study next. A good plan fits in one line: test yourself, leave a gap, sleep, mix, explain."
+   }
+  ]
+ },
+ "questions": [
+  {
+   "kind": "choice",
+   "question": "After one week, who remembered more of the text?",
+   "options": [
+    "The group that had tested themselves",
+    "The group that read it four times",
+    "Both groups remembered the same",
+    "Neither group remembered anything"
+   ],
+   "answer": "The group that had tested themselves",
+   "why": "Trying to remember makes the path to an idea stronger. Reading again only makes it look familiar.",
+   "page": 3,
+   "quote": "the group that had tested themselves remembered about 61 percent, and the readers about 40 percent"
+  },
+  {
+   "kind": "choice",
+   "question": "When do we forget the fastest?",
+   "options": [
+    "About one month later",
+    "At the same speed all the time",
+    "Right after learning something",
+    "Only after the first week"
+   ],
+   "answer": "Right after learning something",
+   "why": "The curve drops steeply at the start and then becomes almost flat.",
+   "page": 1,
+   "quote": "Forgetting is fastest right after learning, and then it slows down."
+  },
+  {
+   "kind": "choice",
+   "question": "You have five hours to study. What works best?",
+   "options": [
+    "Five hours in the last night",
+    "Five hours on the first day",
+    "One hour on each of five days",
+    "It makes no difference"
+   ],
+   "answer": "One hour on each of five days",
+   "why": "In the gaps you start to forget, and bringing the idea back is what makes it last.",
+   "page": 4,
+   "quote": "Five hours in one night and one hour on five days are the same amount of work. The second plan wins almost every time."
+  },
+  {
+   "kind": "choice",
+   "question": "What is chunking?",
+   "options": [
+    "Reading a text in small parts",
+    "Grouping small pieces into one meaningful unit",
+    "Doing two things at the same time",
+    "Learning a list from the end"
+   ],
+   "answer": "Grouping small pieces into one meaningful unit",
+   "why": "The desk stays small, but one bigger piece takes only one place on it.",
+   "page": 2,
+   "quote": "Grouping small pieces into one meaningful unit is called chunking."
+  },
+  {
+   "kind": "open",
+   "question": "What does sleep do for the things you learned that day?",
+   "options": [],
+   "answer": "The brain replays parts of the day and makes the new memories more stable.",
+   "why": "This is called consolidation.",
+   "page": 5,
+   "quote": "During sleep the brain replays parts of the day and makes new memories more stable."
+  },
+  {
+   "kind": "choice",
+   "question": "Why does mixing different kinds of problems help?",
+   "options": [
+    "It feels easier than practising one kind",
+    "You learn to choose the right method",
+    "You need less time for each problem",
+    "You never make mistakes"
+   ],
+   "answer": "You learn to choose the right method",
+   "why": "When all problems are the same kind, the method is already chosen for you.",
+   "page": 6,
+   "quote": "Mixing teaches you to choose the method, not only to use it."
+  },
+  {
+   "kind": "choice",
+   "question": "How many things can working memory hold, in newer research?",
+   "options": [
+    "About seven",
+    "About twenty",
+    "There is no limit",
+    "About four"
+   ],
+   "answer": "About four",
+   "why": "Seven is the famous number from 1956. Later research found fewer.",
+   "page": 2,
+   "quote": "Later research by Nelson Cowan put the number closer to four."
+  },
+  {
+   "kind": "choice",
+   "question": "You forgot an idea in a review. What comes next?",
+   "options": [
+    "Start again with a short gap",
+    "Wait longer before the next review",
+    "Skip it and learn something new",
+    "Read the whole book again"
+   ],
+   "answer": "Start again with a short gap",
+   "why": "The gap grows when you remember, and becomes short again when you forget.",
+   "page": 4,
+   "quote": "Each time you forget it, start again with a short gap."
+  },
+  {
+   "kind": "choice",
+   "question": "What is a good use of the hour before bed?",
+   "options": [
+    "A whole new chapter",
+    "The hardest problems",
+    "A short review",
+    "Studying until you can't any more"
+   ],
+   "answer": "A short review",
+   "why": "Sleep makes what you just reviewed more stable.",
+   "page": 5,
+   "quote": "So the hour before bed is a good time for a short review, and a bad time to start a whole new chapter."
+  },
+  {
+   "kind": "open",
+   "question": "Why is a quiz also a way to learn, and not only a way to measure?",
+   "options": [],
+   "answer": "Pulling an idea out of memory makes the path to it stronger.",
+   "why": "This is the testing effect.",
+   "page": 3,
+   "quote": "Pulling an idea out of memory makes the path to it stronger."
+  }
+ ],
+ "answers": [
+  {
+   "question": "Why do I forget so fast?",
+   "found": true,
+   "answer": "Because the brain meets far more than it can use. It keeps what comes back and lets the rest go [1]. Most of it is lost right after learning, and then forgetting slows down [2].",
+   "sources": [
+    {
+     "number": 1,
+     "page": 1,
+     "quote": "it keeps what comes back and lets the rest go"
+    },
+    {
+     "number": 2,
+     "page": 1,
+     "quote": "Forgetting is fastest right after learning, and then it slows down."
+    }
+   ]
+  },
+  {
+   "question": "Is reading again a good way to study?",
+   "found": true,
+   "answer": "Not really. It feels good because the text looks familiar, but recognising a page is not the same as remembering it [1]. In one study, students who tested themselves remembered about 61 percent after a week, and those who only read remembered about 40 percent [2].",
+   "sources": [
+    {
+     "number": 1,
+     "page": 3,
+     "quote": "recognising a page is not the same as being able to remember it"
+    },
+    {
+     "number": 2,
+     "page": 3,
+     "quote": "the group that had tested themselves remembered about 61 percent, and the readers about 40 percent"
+    }
+   ]
+  },
+  {
+   "question": "My test is in one week. When should I review?",
+   "found": true,
+   "answer": "Leave a gap of one or two days between reviews [1]. Each time you remember something, wait a little longer. Each time you forget it, start again with a short gap [2].",
+   "sources": [
+    {
+     "number": 1,
+     "page": 4,
+     "quote": "For a test in one week, a gap of one or two days worked well."
+    },
+    {
+     "number": 2,
+     "page": 4,
+     "quote": "Each time you forget it, start again with a short gap."
+    }
+   ]
+  }
+ ]
+}
